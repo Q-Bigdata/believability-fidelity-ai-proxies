@@ -1,0 +1,868 @@
+{
+ "exclusions": {
+  "main": {
+   "game_rows": 1140,
+   "non_test_games": 1140,
+   "games_with_verdict": 1140,
+   "games_after_joins": 1140,
+   "excluded_expt_aware_games": 88,
+   "excluded_expt_aware_interrogators": 22,
+   "games_with_empty_conversation": 38,
+   "excluded_lt2_messages": 29,
+   "excluded_malformed": 0,
+   "n_games_analysed": 1023,
+   "n_interrogators": 279,
+   "witness_conversations_with_no_witness_message": 46
+  },
+  "15min": {
+   "game_rows": 392,
+   "non_test_games_with_verdict_status": 392,
+   "games_inconsistent_verdict": 0,
+   "games_with_verdict": 392,
+   "games_after_joins": 392,
+   "games_unmapped_system": 0,
+   "excluded_expt_aware_games": 0,
+   "games_with_empty_conversation": 0,
+   "excluded_lt2_messages": 0,
+   "excluded_malformed": 0,
+   "n_games_analysed": 392,
+   "n_interrogators": 204,
+   "witness_conversations_with_no_witness_message": 0
+  }
+ },
+ "n_games": {
+  "main": 1023,
+  "15min": 392
+ },
+ "R1_paired_main": {
+  "GPT-4.5-PERSONA": {
+   "n_games": 254,
+   "ai_judged_human": 0.7283464566929134,
+   "paired_human_judged_human": 0.2716535433070866,
+   "ci_cluster": [
+    0.675997233201581,
+    0.7800121951219512
+   ],
+   "binom_p_vs_half": 2.0324866842125562e-13,
+   "cluster_boot_p_le_half": 0.0,
+   "n_interrogators": 254
+  },
+  "LLAMA-PERSONA": {
+   "n_games": 247,
+   "ai_judged_human": 0.562753036437247,
+   "paired_human_judged_human": 0.43724696356275305,
+   "ci_cluster": [
+    0.5,
+    0.6250124501992032
+   ],
+   "binom_p_vs_half": 0.056060714404103006,
+   "cluster_boot_p_le_half": 0.026,
+   "n_interrogators": 247
+  },
+  "GPT-4.5-NO-PERSONA": {
+   "n_games": 141,
+   "ai_judged_human": 0.3546099290780142,
+   "paired_human_judged_human": 0.6453900709219857,
+   "ci_cluster": [
+    0.2796351674641148,
+    0.43704861111111104
+   ],
+   "binom_p_vs_half": 0.0006993659206296753,
+   "cluster_boot_p_le_half": 1.0,
+   "n_interrogators": 141
+  },
+  "LLAMA-NO-PERSONA": {
+   "n_games": 123,
+   "ai_judged_human": 0.3821138211382114,
+   "paired_human_judged_human": 0.6178861788617886,
+   "ci_cluster": [
+    0.3032170465147275,
+    0.4772974308300395
+   ],
+   "binom_p_vs_half": 0.011275812317410648,
+   "cluster_boot_p_le_half": 0.992,
+   "n_interrogators": 123
+  },
+  "GPT-4o-NO-PERSONA": {
+   "n_games": 125,
+   "ai_judged_human": 0.216,
+   "paired_human_judged_human": 0.784,
+   "ci_cluster": [
+    0.14283181357649447,
+    0.28682329393823863
+   ],
+   "binom_p_vs_half": 1.1784452984726365e-10,
+   "cluster_boot_p_le_half": 1.0,
+   "n_interrogators": 125
+  },
+  "ELIZA": {
+   "n_games": 133,
+   "ai_judged_human": 0.23308270676691728,
+   "paired_human_judged_human": 0.7669172932330828,
+   "ci_cluster": [
+    0.16526150240532875,
+    0.30661187640634424
+   ],
+   "binom_p_vs_half": 4.907183565421115e-10,
+   "cluster_boot_p_le_half": 1.0,
+   "n_interrogators": 133
+  },
+  "Human (pooled over opponents)": {
+   "rate": 0.5317693059628543,
+   "ci_cluster": [
+    0.4999877571008815,
+    0.5626236383943993
+   ]
+  }
+ },
+ "R1_paired_15": {
+  "GPT-5-PERSONA": {
+   "n_games": 148,
+   "ai_judged_human": 0.5878378378378378,
+   "paired_human_judged_human": 0.41216216216216217,
+   "ci_cluster": [
+    0.509927365947447,
+    0.6689189189189189
+   ],
+   "binom_p_vs_half": 0.039518382596540266,
+   "cluster_boot_p_le_half": 0.014,
+   "n_interrogators": 148
+  },
+  "LLAMA-PERSONA": {
+   "n_games": 149,
+   "ai_judged_human": 0.5570469798657718,
+   "paired_human_judged_human": 0.4429530201342282,
+   "ci_cluster": [
+    0.48,
+    0.6363636363636364
+   ],
+   "binom_p_vs_half": 0.1897585579067378,
+   "cluster_boot_p_le_half": 0.094,
+   "n_interrogators": 149
+  },
+  "ELIZA": {
+   "n_games": 95,
+   "ai_judged_human": 0.16842105263157894,
+   "paired_human_judged_human": 0.8315789473684211,
+   "ci_cluster": [
+    0.1020178858060078,
+    0.2439218993253762
+   ],
+   "binom_p_vs_half": 3.4675436577962654e-11,
+   "cluster_boot_p_le_half": 1.0,
+   "n_interrogators": 95
+  },
+  "Human (pooled over opponents)": {
+   "rate": 0.5255102040816326,
+   "ci_cluster": [
+    0.47179123711340204,
+    0.5761518439863255
+   ]
+  }
+ },
+ "R2_empty": {
+  "n_games_with_empty_conversation": 38,
+  "n_games_kept": 985,
+  "rates": {
+   "GPT-4.5-PERSONA": 0.7387755102040816,
+   "LLAMA-PERSONA": 0.5666666666666667,
+   "GPT-4.5-NO-PERSONA": 0.35074626865671643,
+   "LLAMA-NO-PERSONA": 0.3846153846153846,
+   "GPT-4o-NO-PERSONA": 0.2195121951219512,
+   "ELIZA": 0.23015873015873012,
+   "Human": 0.5279187817258884
+  },
+  "beta_corr_with_main": 0.9958233262421098,
+  "c2st_LR": {
+   "GPT-4.5-PERSONA": 0.9904651403708692,
+   "LLAMA-PERSONA": 0.9721108291032149
+  }
+ },
+ "R3_style_only": {
+  "features": [
+   "mean_chars",
+   "lower_start",
+   "no_term_punct",
+   "apos_omit",
+   "slang_rate",
+   "emoji_rate",
+   "question_rate",
+   "fp_rate",
+   "hedge_rate",
+   "refusal_rate",
+   "profanity_rate"
+  ],
+  "beta": {
+   "mean_chars": -0.09858974311080371,
+   "lower_start": 0.19353017524322652,
+   "no_term_punct": 0.31467073085909314,
+   "apos_omit": 0.17492384246251882,
+   "slang_rate": 0.09647465651523673,
+   "emoji_rate": 0.12975745617866374,
+   "question_rate": 0.049589068522452255,
+   "fp_rate": 0.016745493159240496,
+   "hedge_rate": -0.04426075684897478,
+   "refusal_rate": 0.041904812494786794,
+   "profanity_rate": 0.2256285226348291
+  },
+  "point": {
+   "GPT-4.5-PERSONA": {
+    "ds": 0.9836988412178178,
+    "par": 1.9280912712989264,
+    "orth": 3.0876415657186986,
+    "share_sq_par": 0.2805461720120579
+   },
+   "LLAMA-PERSONA": {
+    "ds": 0.7406504780058162,
+    "par": 1.451706215246202,
+    "orth": 2.017792082882075,
+    "share_sq_par": 0.34107020934166526
+   },
+   "GPT-4.5-NO-PERSONA": {
+    "ds": -0.7962425776453563,
+    "par": -1.5606690782454906,
+    "orth": 3.4129145796586546,
+    "share_sq_par": 0.17294407617742444
+   },
+   "LLAMA-NO-PERSONA": {
+    "ds": -0.6239314061094645,
+    "par": -1.2229319051749759,
+    "orth": 1.5099870704857516,
+    "share_sq_par": 0.3961100690271299
+   },
+   "GPT-4o-NO-PERSONA": {
+    "ds": -1.0204730234281878,
+    "par": -2.0001702214389807,
+    "orth": 3.5810664568562016,
+    "share_sq_par": 0.23778591370839594
+   },
+   "ELIZA": {
+    "ds": -0.7514503276260643,
+    "par": -1.4728743765895265,
+    "orth": 2.560037910882387,
+    "share_sq_par": 0.248689770850833
+   }
+  },
+  "ci_cluster": {
+   "GPT-4.5-PERSONA": {
+    "ds": [
+     0.7747149924103134,
+     1.2312260492980631
+    ],
+    "par": [
+     0.05044043600812428,
+     2.2606121030752053
+    ],
+    "orth": [
+     2.8541483003952917,
+     3.6694357703383345
+    ],
+    "share_sq_par": [
+     0.00019563666425239507,
+     0.3823232233573139
+    ]
+   },
+   "LLAMA-PERSONA": {
+    "ds": [
+     0.5920575416052328,
+     0.9026305119650263
+    ],
+    "par": [
+     0.03710537759457064,
+     1.7032806465433568
+    ],
+    "orth": [
+     1.7963800483384849,
+     2.5219960536196897
+    ],
+    "share_sq_par": [
+     0.00022687981524822037,
+     0.4705305564439997
+    ]
+   }
+  },
+  "human_penalty_OR_per_sd": {
+   "OR": 1.5495177803694726,
+   "lo": 1.3624790765088366,
+   "hi": 1.7622328247662928
+  }
+ },
+ "R4_no_refusal": {
+  "point": {
+   "GPT-4.5-PERSONA": {
+    "ds": 1.015709610401963,
+    "par": 1.462738414108216,
+    "orth": 3.8313729753182737,
+    "share_sq_par": 0.1272133182827253
+   },
+   "LLAMA-PERSONA": {
+    "ds": 0.7809293548949297,
+    "par": 1.1246278999541044,
+    "orth": 2.6799805828919627,
+    "share_sq_par": 0.14973071625742038
+   }
+  },
+  "ci_cluster": {
+   "GPT-4.5-PERSONA": {
+    "ds": [
+     0.7727808135844555,
+     1.2753798097727116
+    ],
+    "par": [
+     0.9869211663991725,
+     1.8543776853912373
+    ],
+    "orth": [
+     3.6090060752838364,
+     4.07235445107051
+    ],
+    "share_sq_par": [
+     0.0593922602606408,
+     0.20175827778204494
+    ]
+   },
+   "LLAMA-PERSONA": {
+    "ds": [
+     0.5965615293043335,
+     0.9902142251145369
+    ],
+    "par": [
+     0.7340122687766596,
+     1.4659233710990331
+    ],
+    "orth": [
+     2.48288114962494,
+     2.915808828748865
+    ],
+    "share_sq_par": [
+     0.06447202115331371,
+     0.24875357947152033
+    ]
+   }
+  }
+ },
+ "R4_ridge5": {
+  "point": {
+   "GPT-4.5-PERSONA": {
+    "ds": 1.0091753255945408,
+    "par": 1.506922519795825,
+    "orth": 3.8142401636189387,
+    "share_sq_par": 0.13501293799566227
+   },
+   "LLAMA-PERSONA": {
+    "ds": 0.7778274666602332,
+    "par": 1.1614688709669954,
+    "orth": 2.664261172240363,
+    "share_sq_par": 0.15969722069026282
+   }
+  },
+  "ci_cluster": {
+   "GPT-4.5-PERSONA": {
+    "ds": [
+     0.7758284498410818,
+     1.2823117676306015
+    ],
+    "par": [
+     1.02193795700054,
+     1.8395755496917128
+    ],
+    "orth": [
+     3.597162719306277,
+     4.068611357613924
+    ],
+    "share_sq_par": [
+     0.062096811939467964,
+     0.19887901063379634
+    ]
+   },
+   "LLAMA-PERSONA": {
+    "ds": [
+     0.5726616562073662,
+     0.9894522383782828
+    ],
+    "par": [
+     0.7490871174680964,
+     1.4230086646645779
+    ],
+    "orth": [
+     2.4731335122490945,
+     2.9045525622245094
+    ],
+    "share_sq_par": [
+     0.06729116317377948,
+     0.24119474668991606
+    ]
+   }
+  },
+  "beta_corr_with_main": 0.9996577457468219
+ },
+ "main_point_cluster": {
+  "point": {
+   "GPT-4.5-PERSONA": {
+    "ds": 1.0155351919042768,
+    "par": 1.4610017798480943,
+    "orth": 3.8320643660711555,
+    "share_sq_par": 0.12690976261227585
+   },
+   "LLAMA-PERSONA": {
+    "ds": 0.7809160941117309,
+    "par": 1.1234665351870954,
+    "orth": 2.6805075035238466,
+    "share_sq_par": 0.1494178523822633
+   }
+  },
+  "ci_cluster": {
+   "GPT-4.5-PERSONA": {
+    "ds": [
+     0.7814196435338936,
+     1.2902997179510196
+    ],
+    "par": [
+     0.10773944446007765,
+     1.7936544521380653
+    ],
+    "orth": [
+     3.6492077581272717,
+     4.1651102207156265
+    ],
+    "share_sq_par": [
+     0.0006799804359299984,
+     0.19108817617588802
+    ]
+   },
+   "LLAMA-PERSONA": {
+    "ds": [
+     0.5955713389219162,
+     0.9884178674947902
+    ],
+    "par": [
+     0.08301487167467893,
+     1.3859434922620442
+    ],
+    "orth": [
+     2.4956165935832693,
+     2.97788083324293
+    ],
+    "share_sq_par": [
+     0.0008280411828489359,
+     0.22503313443337952
+    ]
+   }
+  }
+ },
+ "refusal_prevalence": {
+  "Human": 0.002932551319648094,
+  "GPT-4.5-PERSONA": 0.0,
+  "LLAMA-PERSONA": 0.0,
+  "GPT-4.5-NO-PERSONA": 0.0,
+  "LLAMA-NO-PERSONA": 0.0,
+  "GPT-4o-NO-PERSONA": 0.0,
+  "ELIZA": 0.015037593984962405
+ },
+ "R5_15min_refit": {
+  "cv_auc": 0.6698578322681623,
+  "cv_acc": 0.625,
+  "beta": {
+   "n_msgs": 0.17029556649838637,
+   "mean_chars": 0.20198334524606376,
+   "lower_start": 0.10496384309288664,
+   "no_term_punct": 0.11965494564613074,
+   "apos_omit": -0.08410238236352653,
+   "slang_rate": 0.5178968266659302,
+   "emoji_rate": -0.06950186888069103,
+   "question_rate": -0.05983342159950535,
+   "log_latency": 0.38580389356407263,
+   "fp_rate": 0.234303191020055,
+   "hedge_rate": -0.04300866772326774,
+   "refusal_rate": -0.0336337076042149,
+   "profanity_rate": 0.3425691863587065
+  },
+  "corr_with_5min": 0.10107276124755016,
+  "decomposition_own_gradient": {
+   "GPT-5-PERSONA": {
+    "ds": 0.27691832720255904,
+    "par": 0.3302947139361217,
+    "orth": 4.743236163020866,
+    "share_sq_par": 0.004825617973085072
+   },
+   "LLAMA-PERSONA": {
+    "ds": 0.2705317893426151,
+    "par": 0.3226771621590265,
+    "orth": 4.478392308634727,
+    "share_sq_par": 0.005164679583597534
+   },
+   "ELIZA": {
+    "ds": -1.3523610232841854,
+    "par": -1.613030462217397,
+    "orth": 3.5669184980760207,
+    "share_sq_par": 0.16978176178993343
+   }
+  },
+  "transfer_auc_5min_model": 0.5791835137602713
+ },
+ "R6_c2st": {
+  "GPT-4.5-PERSONA": {
+   "LR_all": 0.9791238521870983,
+   "LR_no_platform": 0.9695411057488782,
+   "HGB_no_platform": 0.9876444146827686
+  },
+  "LLAMA-PERSONA": {
+   "LR_all": 0.957470090746831,
+   "LR_no_platform": 0.9280852141633126,
+   "HGB_no_platform": 0.9401617058662899
+  },
+  "GPT-4.5-NO-PERSONA": {
+   "LR_all": 0.9740611329492592,
+   "LR_no_platform": 0.9678979222561926,
+   "HGB_no_platform": 0.9860582489271577
+  },
+  "LLAMA-NO-PERSONA": {
+   "LR_all": 0.9186872660515462,
+   "LR_no_platform": 0.8693862305191967,
+   "HGB_no_platform": 0.8698670417789223
+  },
+  "GPT-4o-NO-PERSONA": {
+   "LR_all": 0.9788934506353861,
+   "LR_no_platform": 0.9754916911045942,
+   "HGB_no_platform": 0.9730518084066471
+  },
+  "ELIZA": {
+   "LR_all": 0.974481658692185,
+   "LR_no_platform": 0.9627661529189543,
+   "HGB_no_platform": 0.9783990768710633
+  }
+ },
+ "R7_machine_judge": {
+  "n": 300,
+  "judge_accuracy": 0.9466666666666667,
+  "human_accuracy": 0.5966666666666667,
+  "latency_rule_accuracy": 0.7233333333333334,
+  "latency_rule_agreement_with_judge": 0.71,
+  "judge_verdict_cv_auc_all_features": 0.9346064814814816,
+  "judge_verdict_cv_auc_text_style_only": 0.8870637464387465,
+  "games_with_empty_conversation": 13,
+  "judge_accuracy_excl_empty": 0.9581881533101045,
+  "human_accuracy_excl_empty": 0.5993031358885017,
+  "diff_ci_cluster": [
+   0.29369262659164935,
+   0.4052331743508214
+  ],
+  "games_with_any_refusal": 1
+ },
+ "R8_divergence": {
+  "K10": {
+   "GPT-4.5-PERSONA": {
+    "kl": 0.7216484664150973,
+    "b": 0.9008417311090092,
+    "frontier_exact": 0.6927943283150512,
+    "one_sided": 0.6927943283150512,
+    "bound": 0.2169082186987225,
+    "excess": 0.02885413810004611
+   },
+   "LLAMA-PERSONA": {
+    "kl": 0.4935223097555423,
+    "b": 0.7320996961132054,
+    "frontier_exact": 0.4510284013683239,
+    "one_sided": 0.4510284013683239,
+    "bound": 0.14325819273501353,
+    "excess": 0.04249390838721839
+   },
+   "GPT-4.5-NO-PERSONA": {
+    "kl": 0.7382391594647987,
+    "b": -0.805246660804184,
+    "frontier_exact": 0.6510946648092321,
+    "one_sided": 0.0,
+    "bound": 0.1733152907292278,
+    "excess": 0.08714449465556662
+   },
+   "LLAMA-NO-PERSONA": {
+    "kl": 0.3696371062231454,
+    "b": -0.5863939475391614,
+    "frontier_exact": 0.3241092069261031,
+    "one_sided": 0.0,
+    "bound": 0.09190898564973361,
+    "excess": 0.04552789929704226
+   },
+   "GPT-4o-NO-PERSONA": {
+    "kl": 1.2705002112206991,
+    "b": -1.0502777126496072,
+    "frontier_exact": 1.2346661281933695,
+    "one_sided": 0.0,
+    "bound": 0.2948406189335148,
+    "excess": 0.0358340830273296
+   },
+   "ELIZA": {
+    "kl": 0.7120422370589264,
+    "b": -0.8207279830368703,
+    "frontier_exact": 0.6800225240482152,
+    "one_sided": 0.0,
+    "bound": 0.18004352080307043,
+    "excess": 0.03201971301071127
+   }
+  },
+  "K20": {
+   "GPT-4.5-PERSONA": {
+    "kl": 0.7614900052940049,
+    "b": 0.9375037595065014,
+    "frontier_exact": 0.6883780661343024,
+    "one_sided": 0.6883780661343024,
+    "bound": 0.16805963172108224,
+    "excess": 0.07311193915970249
+   },
+   "LLAMA-PERSONA": {
+    "kl": 0.5218821775422815,
+    "b": 0.7452604586053136,
+    "frontier_exact": 0.43611518875709465,
+    "one_sided": 0.43611518875709465,
+    "bound": 0.10620220416947328,
+    "excess": 0.08576698878518685
+   },
+   "GPT-4.5-NO-PERSONA": {
+    "kl": 0.8543260362096031,
+    "b": -0.8297538961267733,
+    "frontier_exact": 0.6676084164414797,
+    "one_sided": 0.0,
+    "bound": 0.13164851730180718,
+    "excess": 0.1867176197681234
+   },
+   "LLAMA-NO-PERSONA": {
+    "kl": 0.46925762008647565,
+    "b": -0.6323296901657169,
+    "frontier_exact": 0.36959975837267955,
+    "one_sided": 0.0,
+    "bound": 0.0764547582723676,
+    "excess": 0.09965786171379609
+   },
+   "GPT-4o-NO-PERSONA": {
+    "kl": 1.4377576974025443,
+    "b": -1.0758854442332375,
+    "frontier_exact": 1.215701717618024,
+    "one_sided": 0.0,
+    "bound": 0.22133466389493686,
+    "excess": 0.2220559797845203
+   },
+   "ELIZA": {
+    "kl": 0.7406502586984485,
+    "b": -0.8088156119985545,
+    "frontier_exact": 0.6307951172103039,
+    "one_sided": 0.0,
+    "bound": 0.1250882229016806,
+    "excess": 0.10985514148814457
+   }
+  },
+  "excess_ci_cluster_refit_rebin": {
+   "GPT-4.5-PERSONA": [
+    0.02145550545759472,
+    0.1541746071353588
+   ],
+   "LLAMA-PERSONA": [
+    0.023352342528752918,
+    0.1575077154559844
+   ]
+  }
+ },
+ "R9_reasons": {
+  "n_classes": 23,
+  "table": [
+   {
+    "cls": "Question handling",
+    "share_chose_human": 0.11948529411764706,
+    "share_chose_ai": 0.06263048016701461,
+    "p": 0.002541112253183112,
+    "p_bonf": 0.05844558182321157,
+    "p_holm": 0.05844558182321157
+   },
+   {
+    "cls": "Conversational flow",
+    "share_chose_human": 0.11397058823529412,
+    "share_chose_ai": 0.1732776617954071,
+    "p": 0.00869056581953774,
+    "p_bonf": 0.19988301384936802,
+    "p_holm": 0.1911924480298303
+   },
+   {
+    "cls": "Formal vs informal",
+    "share_chose_human": 0.18933823529411764,
+    "share_chose_ai": 0.2588726513569937,
+    "p": 0.00944898553609281,
+    "p_bonf": 0.21732666733013464,
+    "p_holm": 0.19842869625794904
+   },
+   {
+    "cls": "Spelling and grammar",
+    "share_chose_human": 0.11764705882352941,
+    "share_chose_ai": 0.081419624217119,
+    "p": 0.06916481156798059,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Lack of knowledge",
+    "share_chose_human": 0.05330882352941176,
+    "share_chose_ai": 0.033402922755741124,
+    "p": 0.16258135266977555,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Formatting",
+    "share_chose_human": 0.014705882352941176,
+    "share_chose_ai": 0.006263048016701462,
+    "p": 0.2344699864543905,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Recent events",
+    "share_chose_human": 0.01838235294117647,
+    "share_chose_ai": 0.010438413361169102,
+    "p": 0.4271091970293307,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Common ground",
+    "share_chose_human": 0.009191176470588236,
+    "share_chose_ai": 0.0041753653444676405,
+    "p": 0.458157029032371,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Brevity vs verbosity",
+    "share_chose_human": 0.058823529411764705,
+    "share_chose_ai": 0.0709812108559499,
+    "p": 0.5077811863300059,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Unclear/Other",
+    "share_chose_human": 0.04963235294117647,
+    "share_chose_ai": 0.060542797494780795,
+    "p": 0.5301563054940575,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Gut feeling",
+    "share_chose_human": 0.13602941176470587,
+    "share_chose_ai": 0.12108559498956159,
+    "p": 0.5365808514482262,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Admits AI identity",
+    "share_chose_human": 0.001838235294117647,
+    "share_chose_ai": 0.0041753653444676405,
+    "p": 0.6023479498831182,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Time & location ",
+    "share_chose_human": 0.009191176470588236,
+    "share_chose_ai": 0.014613778705636743,
+    "p": 0.6080729540664138,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "AI comparison",
+    "share_chose_human": 0.03308823529411765,
+    "share_chose_ai": 0.027139874739039668,
+    "p": 0.7105952051645366,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Uncertainty",
+    "share_chose_human": 0.05330882352941176,
+    "share_chose_ai": 0.060542797494780795,
+    "p": 0.7160330565093423,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Personality traits",
+    "share_chose_human": 0.1801470588235294,
+    "share_chose_ai": 0.17118997912317327,
+    "p": 0.7694084242147505,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Emotional expression",
+    "share_chose_human": 0.016544117647058824,
+    "share_chose_ai": 0.012526096033402923,
+    "p": 0.7849539214887353,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Response timing",
+    "share_chose_human": 0.07904411764705882,
+    "share_chose_ai": 0.07306889352818371,
+    "p": 0.809333754413424,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Topic initiative",
+    "share_chose_human": 0.03125,
+    "share_chose_ai": 0.027139874739039668,
+    "p": 0.8390475412056257,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Personal details",
+    "share_chose_human": 0.05514705882352941,
+    "share_chose_ai": 0.05219206680584551,
+    "p": 0.944037687725163,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Humor and wit",
+    "share_chose_human": 0.014705882352941176,
+    "share_chose_ai": 0.016701461377870562,
+    "p": 0.9966522455452016,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Specific knowledge",
+    "share_chose_human": 0.06433823529411764,
+    "share_chose_ai": 0.06263048016701461,
+    "p": 1.0,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Game understanding",
+    "share_chose_human": 0.009191176470588236,
+    "share_chose_ai": 0.008350730688935281,
+    "p": 1.0,
+    "p_bonf": 1.0,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "R10_15min": {
+  "game_rows": 392,
+  "non_test_games_with_verdict_status": 392,
+  "games_inconsistent_verdict": 0,
+  "games_with_verdict": 392,
+  "games_after_joins": 392,
+  "games_unmapped_system": 0,
+  "excluded_expt_aware_games": 0,
+  "games_with_empty_conversation": 0,
+  "excluded_lt2_messages": 0,
+  "excluded_malformed": 0,
+  "n_games_analysed": 392,
+  "n_interrogators": 204,
+  "witness_conversations_with_no_witness_message": 0
+ }
+}

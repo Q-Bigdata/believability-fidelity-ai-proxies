@@ -1,0 +1,8 @@
+{
+ "n_checks": 1200,
+ "n_solver_failures": 0,
+ "max_abs_rel": 1.3253383959059644e-10,
+ "median_abs_rel": 3.837739612812062e-16,
+ "seed": 20261215,
+ "note": "replaces the exact-rate check of theory_verify_rev.py, whose logit-parameterised SLSQP failed to satisfy the constraint in at least one instance (reported as Infinity)"
+}

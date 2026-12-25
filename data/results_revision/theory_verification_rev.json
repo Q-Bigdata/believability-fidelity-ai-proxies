@@ -1,0 +1,69 @@
+{
+ "n_instances": 300,
+ "seed": 20261214,
+ "max_abs_cross_entropy_identity": 7.105427357601002e-15,
+ "max_abs_density_ratio_identity": 2.6645352591003757e-15,
+ "entropy_regularised_max_TV_from_p": 1.7318091690556903e-05,
+ "entropy_regularised_failures_TV_gt_1em4": 0,
+ "fixed_score_p_is_maximiser_count": 0,
+ "mixture_path_violations": {
+  "B_linear": 0,
+  "TV_linear": 0,
+  "KLr_nonincr": 0,
+  "KLf_nonincr": 0
+ },
+ "mixture_max_abs_B_linear": 8.881784197001252e-16,
+ "mixture_max_abs_TV_linear": 3.3306690738754696e-16,
+ "exact_rate_vs_direct_max_rel": Infinity,
+ "exact_rate_vs_direct_median_rel": 9.211537704531127e-14,
+ "exact_rate_negative_b_mirror_max_abs": 0.0,
+ "exact_rate_bound_violations": 0,
+ "n_exact_rate_checks": 1200,
+ "n_negative_b_checks": 600,
+ "examples": {
+  "binary [0.7, 0.3]->[0.8, 0.2]": {
+   "dB": 0.13862943611198897,
+   "TV_before": 0.10000000000000003,
+   "TV_after": 0.0,
+   "KLr_before": 0.02816755759528336,
+   "KLr_after": 0.0,
+   "KLf_before": 0.025732092477985358,
+   "KLf_after": 0.0
+  },
+  "binary [0.8, 0.2]->[0.9, 0.1]": {
+   "dB": 0.13862943611198908,
+   "TV_before": 0.0,
+   "TV_after": 0.09999999999999999,
+   "KLr_before": 0.0,
+   "KLr_after": 0.036690014034750584,
+   "KLf_before": 0.0,
+   "KLf_after": 0.04440300758688234
+  },
+  "ternary [0.5, 0.4, 0.1]->[0.7, 0.1, 0.2]": {
+   "gain_before": -0.06931471805599454,
+   "gain_after": -0.04054651081081628,
+   "TV_before": 0.1,
+   "TV_after": 0.19999999999999996,
+   "KLr_before": 0.02391205058373512,
+   "KLr_after": 0.13667368312425893
+  },
+  "ternary [0.55, 0.3, 0.15]->[0.5, 0.4, 0.1]": {
+   "gain_before": -0.08958797346140257,
+   "gain_after": -0.06931471805599454,
+   "TV_before": 0.04999999999999996,
+   "TV_after": 0.1,
+   "KLr_before": 0.012963508871928299,
+   "KLr_after": 0.02391205058373512
+  },
+  "gap fixed q=[0.8,0.2], p=[0.8, 0.2]": {
+   "Gamma": 0.27725887222397816,
+   "KL_p_q": 0.0
+  },
+  "gap fixed q=[0.8,0.2], p=[0.9, 0.1]": {
+   "Gamma": 0.13862943611198908,
+   "KL_p_q": 0.036690014034750584
+  },
+  "S5(iv) joint KL of delta(1,1)": 0.7985076962177716,
+  "S5(iv) summed marginal KL": 1.3862943611198906
+ }
+}

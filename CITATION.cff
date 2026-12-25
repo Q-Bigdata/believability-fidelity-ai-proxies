@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or frozen analysis outputs, please cite it using the metadata from this file."
+type: software
+title: "Believability–Fidelity Trade-off in AI Human Proxies: Code and Frozen Outputs"
+authors:
+  - family-names: "Shi"
+    given-names: "Tianyu"
+    affiliation: "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+  - family-names: "Qian"
+    given-names: "Hanqing"
+    affiliation: "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+  - family-names: "Lu"
+    given-names: "Yanchen"
+    affiliation: "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+  - family-names: "Tu"
+    given-names: "Chengyi"
+    affiliation: "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+    orcid: "https://orcid.org/0000-0001-5408-9336"
+license: MIT
+repository-code: "https://github.com/Q-Bigdata/believability-fidelity-ai-proxies"
+keywords:
+  - "large language models"
+  - "human proxies"
+  - "silicon samples"
+  - "Turing test"
+  - "distributional fidelity"
+  - "Kullback-Leibler divergence"

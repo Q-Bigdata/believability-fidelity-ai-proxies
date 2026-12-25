@@ -1,0 +1,34 @@
+{
+  "title": "Believability–Fidelity Trade-off in AI Human Proxies: Code and Frozen Outputs",
+  "description": "Code and frozen analysis outputs accompanying 'Being judged human does not make AI proxies representative of people'. Includes offline reproduction scripts for numerical tables, main Figures 1-4, and theoretical verification checks. No third-party respondent-level GSS microdata rows or Turing-test transcripts are redistributed; external public sources are linked with regeneration scripts.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Shi, Tianyu",
+      "affiliation": "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+    },
+    {
+      "name": "Qian, Hanqing",
+      "affiliation": "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+    },
+    {
+      "name": "Lu, Yanchen",
+      "affiliation": "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+    },
+    {
+      "name": "Tu, Chengyi",
+      "affiliation": "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China",
+      "orcid": "0000-0001-5408-9336"
+    }
+  ],
+  "keywords": [
+    "large language models",
+    "human proxies",
+    "silicon samples",
+    "Turing test",
+    "distributional fidelity",
+    "Kullback-Leibler divergence"
+  ]
+}

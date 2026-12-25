@@ -1,0 +1,103 @@
+{
+ "judges": {
+  "Claude Opus 5": {
+   "n_profiles": 6794,
+   "mean_prob": 0.35664704150721227,
+   "real_share": 0.1177509567265234,
+   "win_all_T1": 0.16522312710437712,
+   "win_baseline": 0.1578875,
+   "win_baseline_ci": [
+    0.13888596720536361,
+    0.17779647927412917
+   ],
+   "dup_within_vector": -0.4463579720280893,
+   "dup_n_vectors": 85,
+   "dup_n_lower": 80
+  },
+  "Gemini 4 Carbon": {
+   "n_profiles": 6794,
+   "mean_prob": 0.18091551368854872,
+   "real_share": 0.1177509567265234,
+   "win_all_T1": 0.05411184764309765,
+   "win_baseline": 0.05381250000000001,
+   "win_baseline_ci": [
+    0.04354059163351472,
+    0.06445804615474503
+   ],
+   "dup_within_vector": -0.8480648332786412,
+   "dup_n_vectors": 85,
+   "dup_n_lower": 78
+  },
+  "GPT-6 Astra": {
+   "n_profiles": 6794,
+   "mean_prob": 0.33785251692670004,
+   "real_share": 0.1177509567265234,
+   "win_all_T1": 0.04471864478114479,
+   "win_baseline": 0.04085000000000001,
+   "win_baseline_ci": [
+    0.03332146345977004,
+    0.04962311917202735
+   ],
+   "dup_within_vector": -0.4256431872575971,
+   "dup_n_vectors": 85,
+   "dup_n_lower": 72
+  }
+ },
+ "agreement_with_opus5": {
+  "Gemini 4 Carbon": {
+   "n": 6794,
+   "pearson": 0.7044746130194701,
+   "spearman": 0.7011032537240011
+  },
+  "GPT-6 Astra": {
+   "n": 6794,
+   "pearson": 0.7901270486183181,
+   "spearman": 0.7873793151526585
+  },
+  "GPT-6 Astra vs Gemini 4 Carbon": {
+   "n": 6794,
+   "pearson": 0.8179340964509907,
+   "spearman": 0.7122026894260021
+  }
+ },
+ "cell_assoc": {
+  "Claude Opus 5": {
+   "spearman_with_fidelity": 0.6747826086956521,
+   "n_cells": 24
+  },
+  "Gemini 4 Carbon": {
+   "spearman_with_fidelity": 0.717982187009896,
+   "n_cells": 24
+  },
+  "GPT-6 Astra": {
+   "spearman_with_fidelity": 0.6408695652173912,
+   "n_cells": 24
+  }
+ },
+ "cell_assoc_cluster_ci": {
+  "Claude Opus 5": [
+   0.07,
+   0.895
+  ],
+  "Gemini 4 Carbon": [
+   0.224,
+   0.895
+  ],
+  "GPT-6 Astra": [
+   -0.017,
+   0.853
+  ]
+ },
+ "tokens": {
+  "gpt-6-astra": {
+   "calls": 680,
+   "inp": 1061832,
+   "out": 61768
+  },
+  "gemini-4-carbon": {
+   "calls": 1069,
+   "inp": 1730803,
+   "out": 256287
+  }
+ }
+}

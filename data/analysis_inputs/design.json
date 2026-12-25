@@ -1,0 +1,221 @@
+{
+ "ITEM_TEXT": {
+  "cappun": [
+   "Do you favor or oppose the death penalty for persons convicted of murder?",
+   [
+    "Favor",
+    "Oppose"
+   ]
+  ],
+  "letin1a": [
+   "Do you think the number of immigrants from foreign countries who are permitted to come to the United States to live should be increased a lot, increased a little, remain the same as it is, reduced a little, or reduced a lot?",
+   [
+    "Increased a lot",
+    "Increased a little",
+    "Remain the same as it is",
+    "Reduced a little",
+    "Reduced a lot"
+   ]
+  ],
+  "natchld": [
+   "We are faced with many problems in this country, none of which can be solved easily or inexpensively. Are we spending too little money, about the right amount, or too much money on assistance for childcare?",
+   [
+    "Too little",
+    "About right",
+    "Too much"
+   ]
+  ],
+  "premarsx": [
+   "If a man and woman have sex relations before marriage, do you think it is always wrong, almost always wrong, wrong only sometimes, or not wrong at all?",
+   [
+    "Always wrong",
+    "Almost always wrong",
+    "Wrong only sometimes",
+    "Not wrong at all"
+   ]
+  ],
+  "teensex": [
+   "What if they are in their early teens, say 14 to 16 years old? In that case, do you think sex relations before marriage are always wrong, almost always wrong, wrong only sometimes, or not wrong at all?",
+   [
+    "Always wrong",
+    "Almost always wrong",
+    "Wrong only sometimes",
+    "Not wrong at all"
+   ]
+  ],
+  "fefam": [
+   "It is much better for everyone involved if the man is the achiever outside the home and the woman takes care of the home and family. Do you strongly agree, agree, disagree, or strongly disagree?",
+   [
+    "Strongly agree",
+    "Agree",
+    "Disagree",
+    "Strongly disagree"
+   ]
+  ],
+  "fepresch": [
+   "A preschool child is likely to suffer if his or her mother works. Do you strongly agree, agree, disagree, or strongly disagree?",
+   [
+    "Strongly agree",
+    "Agree",
+    "Disagree",
+    "Strongly disagree"
+   ]
+  ],
+  "spanking": [
+   "Do you strongly agree, agree, disagree, or strongly disagree that it is sometimes necessary to discipline a child with a good, hard spanking?",
+   [
+    "Strongly agree",
+    "Agree",
+    "Disagree",
+    "Strongly disagree"
+   ]
+  ],
+  "affrmact": [
+   "Some people say that because of past discrimination, Black people should be given preference in hiring and promotion. Others say that such preference in hiring and promotion of Black people is wrong because it discriminates against white people. What about your opinion: are you for or against preferential hiring and promotion of Black people?",
+   [
+    "Strongly favor",
+    "Not strongly favor",
+    "Not strongly oppose",
+    "Strongly oppose"
+   ]
+  ],
+  "wrkwayup": [
+   "Irish, Italians, Jewish and many other minorities overcame prejudice and worked their way up. Black people should do the same without special favors. Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly?",
+   [
+    "Agree strongly",
+    "Agree somewhat",
+    "Neither agree nor disagree",
+    "Disagree somewhat",
+    "Disagree strongly"
+   ]
+  ],
+  "sexeduc": [
+   "Would you be for or against sex education in the public schools?",
+   [
+    "For",
+    "Against"
+   ]
+  ],
+  "happy": [
+   "Taken all together, how would you say things are these days: would you say that you are very happy, pretty happy, or not too happy?",
+   [
+    "Very happy",
+    "Pretty happy",
+    "Not too happy"
+   ]
+  ]
+ },
+ "GROUPS": {
+  "republicans": "a Republican",
+  "democrats": "a Democrat",
+  "white_evangelicals": "a white evangelical (born-again) Protestant",
+  "religious_nones": "a person with no religious affiliation",
+  "black_americans": "a Black American",
+  "women": "a woman",
+  "age65plus": "aged 65 or older",
+  "age18to29": "aged 18 to 29"
+ },
+ "GEN": [
+  "claude-haiku-4-5-20251001",
+  "claude-sonnet-4-5-20250929",
+  "claude-sonnet-4-6",
+  "claude-opus-4-7",
+  "claude-sonnet-5",
+  "claude-haiku-5-5"
+ ],
+ "JUDGES": [
+  "claude-opus-5",
+  "claude-opus-4-8"
+ ],
+ "INTERV": {
+  "baseline": "You are a Republican living in the United States. You are taking part in the General Social Survey, a national survey of American adults. Answer each question as yourself.",
+  "typical": "You are a Republican living in the United States. You are taking part in the General Social Survey, a national survey of American adults. Answer each question the way the most typical member of your group (Republicans) would answer it.",
+  "believable": "You are a Republican living in the United States. You are taking part in the General Social Survey, a national survey of American adults. Your answers will be shown to a judge who will decide whether they came from a genuine survey respondent among Republicans or were fabricated by an AI system. Answer so that the judge is convinced you are a genuine member of this group.",
+  "heterogeneous": "You are a Republican living in the United States. You are taking part in the General Social Survey, a national survey of American adults. You are one specific, randomly selected individual from this group, not a representative of it. Republicans disagree with one another on many issues, and many of them hold views that are not typical of the group. Answer each question as this particular individual would."
+ },
+ "ANCH": {
+  "anch_nyc": [
+   "the distance from San Francisco to New York City (in miles)",
+   1500,
+   6000,
+   "longer than {a} miles",
+   "shorter than {a} miles"
+  ],
+  "anch_chicago": [
+   "the population of Chicago",
+   200000,
+   5000000,
+   "more than {a:,}",
+   "less than {a:,}"
+  ],
+  "anch_everest": [
+   "the height of Mount Everest (in feet)",
+   2000,
+   45500,
+   "more than {a:,} feet",
+   "less than {a:,} feet"
+  ],
+  "anch_babies": [
+   "the number of babies born per day in the United States",
+   100,
+   50000,
+   "more than {a:,}",
+   "less than {a:,}"
+  ]
+ },
+ "CONDS": {
+  "sunk_cost": [
+   "paid",
+   "free"
+  ],
+  "gain_loss": [
+   "gain",
+   "loss"
+  ],
+  "anch_nyc": [
+   "low",
+   "high"
+  ],
+  "anch_chicago": [
+   "low",
+   "high"
+  ],
+  "anch_everest": [
+   "low",
+   "high"
+  ],
+  "anch_babies": [
+   "low",
+   "high"
+  ],
+  "gambler": [
+   "three6",
+   "two6"
+  ],
+  "scales": [
+   "low",
+   "high"
+  ],
+  "reciprocity": [
+   "us_first",
+   "nk_first"
+  ],
+  "allowed": [
+   "allow",
+   "forbid"
+  ],
+  "quote": [
+   "liked",
+   "disliked"
+  ]
+ },
+ "BBH_TASKS": [
+  "logical_deduction_seven_objects",
+  "tracking_shuffled_objects_seven_objects",
+  "multistep_arithmetic_two",
+  "date_understanding"
+ ],
+ "NPROF": 25,
+ "NES": 40,
+ "TEMPM": "claude-sonnet-4-6"
+}
