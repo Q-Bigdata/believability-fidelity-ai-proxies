@@ -17,6 +17,9 @@ authors:
     affiliation: "School of Economics and Management, Zhejiang Sci-Tech University, Hangzhou 310018, China"
     orcid: "https://orcid.org/0000-0001-5408-9336"
 license: MIT
+version: "1.0.0"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25622836"
 repository-code: "https://github.com/Q-Bigdata/believability-fidelity-ai-proxies"
 keywords:
   - "large language models"

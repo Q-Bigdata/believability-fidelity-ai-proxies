@@ -1,6 +1,8 @@
 # Believability–Fidelity Trade-off in AI Human Proxies
 
-Code and frozen outputs accompanying *"Being judged human does not make AI proxies representative of people"*.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622836.svg)](https://doi.org/10.5281/zenodo.25622836)
+
+Code and frozen outputs accompanying *"Being judged human does not make AI proxies representative of people"*. Frozen release `v1.0.0` is permanently archived on Zenodo: <https://doi.org/10.5281/zenodo.25622836>.
 
 ## Environment
 
