@@ -1,8 +1,8 @@
 # Believability–Fidelity Trade-off in AI Human Proxies
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622836.svg)](https://doi.org/10.5281/zenodo.25622836)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622835.svg)](https://doi.org/10.5281/zenodo.25622835)
 
-Code and frozen outputs accompanying *"Being judged human does not make AI proxies representative of people"*. Frozen release `v1.0.0` is permanently archived on Zenodo: <https://doi.org/10.5281/zenodo.25622836>.
+Code and frozen outputs accompanying *"Being judged human does not make AI proxies representative of people"*. Permanently archived on Zenodo (Concept DOI resolving to the latest release): <https://doi.org/10.5281/zenodo.25622835> (initial `v1.0.0` snapshot: <https://doi.org/10.5281/zenodo.25622836>).
 
 ## Environment
 
@@ -28,7 +28,13 @@ python code/revision/reproduce_analysis.py
 python code/revision/reproduce_figures.py
 ```
 
-3. **Run numerical verification of theoretical results** (seed `20261214`; use `15` for a ~2-minute smoke test or `300` to match the archived `data/results_revision/theory_verification_rev.json`):
+3. **Reproduce Study 3 (Many Labs 1 effects with 2019 corrigendum $d=0.76$, role-indicator atlas, sensitivities, and Extended Data Fig. 9)**:
+
+```bash
+python code/revision/reproduce_study3.py
+```
+
+4. **Run numerical verification of theoretical results** (seed `20261214`; use `15` for a quick smoke test or `300` to match the archived `data/results_revision/theory_verification_rev.json`):
 
 ```bash
 python code/revision/theory_verify_rev.py 15 outputs/theory_verification_rev_smoke.json
@@ -52,7 +58,7 @@ python code/original/theory_verify.py
 
 ## Data Sources and Access Conditions
 
-- **General Social Survey (GSS) 1972–2024, Release 3a**: Freely obtainable from NORC at the University of Chicago (<https://gss.norc.org>) under NORC terms of use (`gss7224_r3a.dta`). In accordance with third-party microdata stewardship, **no respondent-level GSS microdata rows are redistributed in this repository** (`human_profiles.csv`, human rows of `profiles.csv`, and judging prompt payloads containing verbatim GSS respondent rows are omitted). Aggregated group marginals (`data/analysis_inputs/gss_groups.json`) and judge probability scores keyed only by synthetic IDs (`real|<group>|rNNNN`) are included so all offline reproduction scripts above run directly; to regenerate the exact 1,600-respondent sample from NORC's public file, download `gss7224_r3a.dta` from NORC and run `code/original/data_prep/gss_prep.py` (fixed seed `20261018`).
+- **General Social Survey (GSS) 1972–2024, Release 3a**: Freely obtainable from NORC at the University of Chicago (<https://gss.norc.org>) under NORC terms of use (`gss7224_r3a.dta`). In accordance with third-party microdata stewardship, **no respondent-level GSS microdata rows are redistributed in this repository** (`human_profiles.csv`, human rows of `profiles.csv`, and judging prompt payloads containing verbatim GSS respondent rows are omitted). Aggregated group marginals (`data/analysis_inputs/gss_groups.json`) and judge probability scores keyed only by synthetic IDs (`real|<group>|rNNNN`) are included so all offline reproduction scripts above run directly; to regenerate the exact 1,600 group-level respondent slots (1,424 distinct GSS respondents; 200 per group drawn without replacement, split 100 judged / 100 holdout, mutually exclusive within each group) from NORC's public file, download `gss7224_r3a.dta` from NORC, extract the twelve analysis items and group variables (`gss_sub.pkl`), and run `code/original/data_prep/gss_prep.py` (fixed seed `20261018`).
 - **Three-party Turing test**: Public release of Jones & Bergen (<https://osf.io/jk7bw>). No verbatim transcripts are redistributed here; `data/model_outputs/tt_llmjudge_prompt.md` uses a synthetic example.
 - **Many Labs 1**: Public release on OSF (<https://doi.org/10.17605/OSF.IO/WX7CK>).
 - **Big-Bench Hard**: Original benchmark release (Suzgun et al., 2023).

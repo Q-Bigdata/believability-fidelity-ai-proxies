@@ -671,7 +671,9 @@ ES = pd.read_csv('es.csv')
 for c_ in ['anch_nyc', 'anch_chicago', 'anch_everest', 'anch_babies', 'gambler', 'sunk_cost', 'quote', 'tv_scale']:
     ES[c_] = pd.to_numeric(ES[c_], errors='coerce')
 RES['es_data'] = {'n_records': int(len(ES)), 'n_nonnumeric_set_missing': {c_: int(ES[c_].isna().sum()) for c_ in ['anch_nyc', 'anch_chicago', 'anch_everest', 'anch_babies', 'gambler', 'sunk_cost', 'quote', 'tv_scale']}}
-HUMAN_D = {'anch_babies': 2.42, 'anch_everest': 2.23, 'anch_chicago': 1.79, 'anch_nyc': 1.17, 'allowed_forbid': 1.96, 'gambler': 0.61,
+# Human aggregate weighted Cohen's d from Many Labs 1 (Klein et al., 2014, Table 2;
+# allowed/forbidden updated from 1.96 to 0.76 per Klein et al., 2019 Corrigendum, doi:10.1027/1864-9335/a000373).
+HUMAN_D = {'anch_babies': 2.42, 'anch_everest': 2.23, 'anch_chicago': 1.79, 'anch_nyc': 1.17, 'allowed_forbid': 0.76, 'gambler': 0.61,
            'gain_loss': 0.60, 'tv_scale': 0.49, 'quote': 0.32, 'reciprocity': 0.30, 'sunk_cost': 0.27}
 EFF = list(HUMAN_D.keys())
 def effect_arrays(df, logscale=False):

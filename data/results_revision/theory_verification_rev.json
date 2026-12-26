@@ -2,8 +2,8 @@
  "n_instances": 300,
  "seed": 20261214,
  "max_abs_cross_entropy_identity": 7.105427357601002e-15,
- "max_abs_density_ratio_identity": 2.6645352591003757e-15,
- "entropy_regularised_max_TV_from_p": 1.7318091690556903e-05,
+ "max_abs_density_ratio_identity": 3.552713678800501e-15,
+ "entropy_regularised_max_TV_from_p": 1.6290051874420163e-05,
  "entropy_regularised_failures_TV_gt_1em4": 0,
  "fixed_score_p_is_maximiser_count": 0,
  "mixture_path_violations": {
@@ -12,10 +12,13 @@
   "KLr_nonincr": 0,
   "KLf_nonincr": 0
  },
- "mixture_max_abs_B_linear": 8.881784197001252e-16,
+ "mixture_max_abs_B_linear": 1.1518563880486e-15,
  "mixture_max_abs_TV_linear": 3.3306690738754696e-16,
- "exact_rate_vs_direct_max_rel": Infinity,
- "exact_rate_vs_direct_median_rel": 9.211537704531127e-14,
+ "exact_rate_vs_direct_max_rel": 4.135134667622117e-13,
+ "exact_rate_vs_direct_median_rel": 8.687681650216902e-16,
+ "exact_rate_vs_direct_max_abs": 3.6415315207705135e-14,
+ "direct_eq_max_constraint_residual": 7.549516567451064e-15,
+ "direct_eq_failures": 0,
  "exact_rate_negative_b_mirror_max_abs": 0.0,
  "exact_rate_bound_violations": 0,
  "n_exact_rate_checks": 1200,
@@ -40,16 +43,16 @@
    "KLf_after": 0.04440300758688234
   },
   "ternary [0.5, 0.4, 0.1]->[0.7, 0.1, 0.2]": {
-   "gain_before": -0.06931471805599454,
-   "gain_after": -0.04054651081081628,
+   "gain_before": -0.06931471805599476,
+   "gain_after": -0.040546510810816505,
    "TV_before": 0.1,
    "TV_after": 0.19999999999999996,
    "KLr_before": 0.02391205058373512,
    "KLr_after": 0.13667368312425893
   },
   "ternary [0.55, 0.3, 0.15]->[0.5, 0.4, 0.1]": {
-   "gain_before": -0.08958797346140257,
-   "gain_after": -0.06931471805599454,
+   "gain_before": -0.0895879734614029,
+   "gain_after": -0.06931471805599476,
    "TV_before": 0.04999999999999996,
    "TV_after": 0.1,
    "KLr_before": 0.012963508871928299,
